@@ -1,3 +1,3 @@
 # Presentation  
 
-<img src="표지.png">
+![](C:\Users\seung\OneDrive\바탕 화면\표지.png)
