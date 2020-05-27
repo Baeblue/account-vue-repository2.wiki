@@ -1,7 +1,7 @@
 Methods involved in Account  
 
 1. The method used to save the account  
-`    @GetMapping("/list")
+    `@GetMapping("/list")
     public List<Account> getList() {
         System.out.println("Get a List...");
 
