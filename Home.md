@@ -1,4 +1,4 @@
-* # Introduction  
+# Introduction  
 
 ## Design Concept  
 1. ~
