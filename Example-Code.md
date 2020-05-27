@@ -1,7 +1,8 @@
 Methods involved in Account  
 
-1. The method used to save the account  
-`@GetMapping("/list")
+1. The method used to save the account
+
+    @GetMapping("/list")
     public List<Account> getList() {
         System.out.println("Get a List...");
 
@@ -19,4 +20,4 @@ Methods involved in Account
         filteredList.sort((a1, a2) -> a2.getId().compareTo(a1.getId()));
 
         return filteredList;
-    }`
+    }
