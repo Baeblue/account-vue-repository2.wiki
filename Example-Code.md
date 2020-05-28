@@ -22,5 +22,23 @@
         return filteredList;
         }  
     List<Account>에서 현재 년/월에 해당하는 데이터만 추출하기 위해 filter 함수를 사용하였습니다.
-
     나중에 입력한 값이 맨 위에 오도록 sort를 이용해 재정렬해주었습니다.
+
+2. ~~  
+  
+    mounted() {
+      this.getAccounts();
+    },
+    methods: {
+      getAccounts() {
+        ApiSvc.get("/list")
+          .then(res => {
+            this.accounts = res.data;
+            // initialize total value.
+            this.total = res.data
+              .map(obj => obj.price)
+              .reduce((price1, price2) => price1 + price2, 0)
+              .toString().replace(/\B(?=(\d{3})+(?!\d))/g, ",");
+          })
+          .catch(e => console.log(e));
+          },
