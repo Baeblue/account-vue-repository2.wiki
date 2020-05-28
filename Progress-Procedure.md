@@ -5,28 +5,28 @@
   
   
   
-### 지출 입력하기  
+### 지출 입력하기 
   
-![지출입력](https://user-images.githubusercontent.com/44233657/83097132-53f77200-a0e2-11ea-8101-d6553df8bfe4.PNG)  
+![지출입력2](https://user-images.githubusercontent.com/44233657/83106158-f4f02800-a0f6-11ea-80a8-8a1ba5031d43.PNG)  
 지출 입력하기 버튼을 누른 후 항목 선택 메뉴에서 '식비'를 선택, 내용 입력 칸에 '케이크'를 입력, 수단 선택 메뉴에서 '체크카드', 금액 입력 칸에 '25000'을 입력한 후 등록 버튼을 누릅니다.  
   
   
-![등록 확인 화면](https://user-images.githubusercontent.com/44233657/83097145-5d80da00-a0e2-11ea-8bb6-e2b9fff9a2f5.PNG)  
+![등록 확인 화면 2](https://user-images.githubusercontent.com/44233657/83106181-fe799000-a0f6-11ea-96c0-c42941a7e910.PNG)  
 확인 버튼을 누르면 입력한 내용이 이번 달 지출 목록에 추가됩니다.  
   
   
   
 ### 이번 달 목록 보기  
   
-(이번 달 목록 화면)  
+![입력 내용 추가된 화면2](https://user-images.githubusercontent.com/44233657/83106206-06393480-a0f7-11ea-911e-1eb01b7f82da.PNG)  
 앞서 입력한 내용이 목록의 맨 위에 추가되었음을 확인할 수 있습니다. 새로 입력된 금액이 누적 지출액에 더해져 나타납니다.
   
   
-(수정클릭하는 화면)  
+![수정 클릭 화면](https://user-images.githubusercontent.com/44233657/83106234-13562380-a0f7-11ea-991c-e3c92c66bc62.PNG)  
 수정 버튼을 클릭하면 수정 양식이 나타납니다.  
   
   
-(수정 화면)  
+![수정하는 화면](https://user-images.githubusercontent.com/44233657/83106252-19e49b00-a0f7-11ea-825e-ee7b8d428960.PNG)  
 금액 입력 칸의 '25000'을 '27000'으로 수정합니다.  
   
   
