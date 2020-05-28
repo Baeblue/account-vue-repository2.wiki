@@ -17,13 +17,11 @@
                 // 현재 년/월에 해당하는 데이터만 추출하기 위해 filter 함수를 사용
                 .filter(a -> a.getYearMonth().equals(cal.get(Calendar.YEAR) + "-" + (cal.get(Calendar.MONTH) + 1)))
                 .collect(Collectors.toList());
-
+        // 나중에 입력한 값이 맨 위에 오도록 sort를 이용해 재정렬
         filteredList.sort((a1, a2) -> a2.getId().compareTo(a1.getId()));
 
         return filteredList;
         }  
-    List<Account>에서 현재 년/월에 해당하는 데이터만 추출하기 위해 filter 함수를 사용하였습니다.
-    나중에 입력한 값이 맨 위에 오도록 sort를 이용해 재정렬해주었습니다.
 
 2. Using Ajax - Client  
   
@@ -32,10 +30,11 @@
         },
         methods: {
           getAccounts() {
+            // Ajax를 이용해 필요한 데이터만을 요청
             ApiSvc.get("/list")
               .then(res => {
                 this.accounts = res.data;
-                // initialize total value.
+                // initialize total value. 누적 지출액 계산
                 this.total = res.data
                   .map(obj => obj.price)
                   .reduce((price1, price2) => price1 + price2, 0)
@@ -43,5 +42,3 @@
               })
               .catch(e => console.log(e));
           },  
-    Ajax를 이용해 필요한 데이터만을 가져왔습니다.
-    Client 단에서 total을 가공하였습니다.
