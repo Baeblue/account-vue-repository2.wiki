@@ -1,6 +1,6 @@
 # Methods involved in Account  
 
-1. The method used to save the account
+1. The method used to get the household list - Server  
 
         @GetMapping("/list")
         public List<Account> getList() {
@@ -21,6 +21,6 @@
 
         return filteredList;
         }  
-List<Account>에서 현재 년/월에 해당하는 데이터만 추출하기 위해 filter 함수를 사용하였습니다.
+    List<Account>에서 현재 년/월에 해당하는 데이터만 추출하기 위해 filter 함수를 사용하였습니다.
 
-나중에 입력한 값이 맨 위에 오도록 sort를 이용해 재정렬해주었습니다.
+    나중에 입력한 값이 맨 위에 오도록 sort를 이용해 재정렬해주었습니다.
