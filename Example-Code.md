@@ -27,18 +27,18 @@
 2. ~~  
   
         mounted() {
-      this.getAccounts();
-    },
-    methods: {
-      getAccounts() {
-        ApiSvc.get("/list")
-          .then(res => {
-            this.accounts = res.data;
-            // initialize total value.
-            this.total = res.data
-              .map(obj => obj.price)
-              .reduce((price1, price2) => price1 + price2, 0)
-              .toString().replace(/\B(?=(\d{3})+(?!\d))/g, ",");
-          })
-          .catch(e => console.log(e));
-              },
+          this.getAccounts();
+        },
+        methods: {
+          getAccounts() {
+            ApiSvc.get("/list")
+              .then(res => {
+                this.accounts = res.data;
+                // initialize total value.
+                this.total = res.data
+                  .map(obj => obj.price)
+                  .reduce((price1, price2) => price1 + price2, 0)
+                  .toString().replace(/\B(?=(\d{3})+(?!\d))/g, ",");
+              })
+              .catch(e => console.log(e));
+                  },
