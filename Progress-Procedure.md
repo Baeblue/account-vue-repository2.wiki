@@ -1,6 +1,6 @@
 ### 홈 화면  
   
-![home2](https://user-images.githubusercontent.com/44233657/83102520-a68b5b00-a0ef-11ea-95b6-fa6d7ed15c78.PNG)  
+![home3](https://user-images.githubusercontent.com/44233657/83106726-ec4c2180-a0f7-11ea-90ed-cb2a0a5c0adf.PNG)  
 처음에 작동시키면 버튼만 있는 기본 화면이 보여집니다.  
   
   
