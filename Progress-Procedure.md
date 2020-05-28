@@ -22,7 +22,7 @@
 앞서 입력한 내용이 목록의 맨 위에 추가되었음을 확인할 수 있습니다. 새로 입력된 금액이 누적 지출액에 더해져 나타납니다.
   
   
-![수정 클릭 화면2](https://user-images.githubusercontent.com/44233657/83108660-1521e600-a0fb-11ea-9c3f-490d3078a593.PNG)  
+![수정 클릭 화면3](https://user-images.githubusercontent.com/44233657/83109205-f07a3e00-a0fb-11ea-8a53-4d829bc516a5.PNG)  
 수정 버튼을 클릭하면 수정 양식이 나타납니다.  
   
   
