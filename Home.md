@@ -10,7 +10,7 @@
   
   
   
-## Why is This Account Efficient?
+## Why Efficient?
 1. 사용자 측면  
     * 상단의 기능별 버튼으로 쉽게 사용 가능  
     * 월별 검색 기능과 그래프로 지난 달의 사용 내역과 누적 지출액 사용 추이 확인 가능  
