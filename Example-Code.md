@@ -2,25 +2,25 @@
 
 1. The method used to get the household list - Server  
 
-        @GetMapping("/list")
-        public List<Account> getList() {
+    @PostMapping("/monthly")
+    public List<Account> findByDate(@RequestBody SelectedDate selectedDate) {
         System.out.println("Get a List...");
 
         List<Account> list = repository.findAll();
 
-        // 현재 년/월에 충족되는 account 만 filter 해서 Front 에 전달
-        TimeZone tz = TimeZone.getTimeZone("Asia/Seoul");
-        Calendar cal = Calendar.getInstance(tz);
-        System.out.println(cal.get(Calendar.YEAR) + "-" + (cal.get(Calendar.MONTH)+1) + "-" + cal.get(Calendar.DATE));
+        String selectedYear = selectedDate.getYear();
+        String selectedMonth = selectedDate.getMonth();
+        System.out.println(selectedYear + "-" + selectedMonth);
 
-        List<Account> filteredList = list.stream()  
-                // 현재 년/월에 해당하는 데이터만 추출하기 위해 filter 함수를 사용
-                .filter(a -> a.getYearMonth().equals(cal.get(Calendar.YEAR) + "-" + (cal.get(Calendar.MONTH) + 1)))
-                .collect(Collectors.toList());
+        // 원하는 달의 리스트만 filter해서 Front에 전달
+        List<Account> selectedList = list.stream()
+        .filter(a -> a.searchedYearMonth().equals(selectedYear + "-" + selectedMonth))
+        .collect(Collectors.toList());
+
         // 나중에 입력한 값이 맨 위에 오도록 sort를 이용해 재정렬
-        filteredList.sort((a1, a2) -> a2.getId().compareTo(a1.getId()));
+        selectedList.sort((a1, a2) -> a2.getId().compareTo(a1.getId()));
 
-        return filteredList;
+        return selectedList;
         }  
 
 2. Using Ajax - Client  
