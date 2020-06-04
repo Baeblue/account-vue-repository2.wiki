@@ -19,7 +19,7 @@
 앞서 입력한 내용이 목록의 맨 위에 추가되었음을 확인할 수 있습니다. 새로 입력된 금액이 누적 지출액에 더해져 나타납니다.
   
   
-![(5)](https://user-images.githubusercontent.com/44233657/83726876-25980a80-a67f-11ea-85dd-8d23eb352d27.png)  
+![(5)](https://user-images.githubusercontent.com/44233657/83729185-431aa380-a682-11ea-99e8-840a900e4881.png)  
 수정 버튼을 클릭하면 수정 양식이 나타납니다.  
   
   
@@ -31,7 +31,7 @@
 확인 버튼을 누르면 수정된 내용이 목록에 적용되고 누적 지출액 또한 수정됩니다.
   
   
-![(8)](https://user-images.githubusercontent.com/44233657/83728663-a5bf6f80-a681-11ea-9172-6c5d5f634a92.png)  
+![(8)](https://user-images.githubusercontent.com/44233657/83729188-46159400-a682-11ea-8512-99c58e9c2cbb.png)  
 삭제 버튼을 누르면 목록에서 해당 행이 삭제됩니다.  
   
   
