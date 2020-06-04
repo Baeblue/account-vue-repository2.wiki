@@ -15,7 +15,7 @@
      
       
 ## 이번 달 목록 보기  
-![(4)](https://user-images.githubusercontent.com/44233657/83726872-2466dd80-a67f-11ea-9cdd-0c4c72febab7.png)  
+![(4)](https://user-images.githubusercontent.com/44233657/83728182-2336b000-a681-11ea-87b7-5580e23b20ce.png)  
 앞서 입력한 내용이 목록의 맨 위에 추가되었음을 확인할 수 있습니다. 새로 입력된 금액이 누적 지출액에 더해져 나타납니다.
   
   
