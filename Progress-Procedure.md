@@ -31,21 +31,21 @@
 확인 버튼을 누르면 수정된 내용이 목록에 적용되고 누적 지출액 또한 수정됩니다.
   
   
-![(8)](https://user-images.githubusercontent.com/44233657/83726889-2a5cbe80-a67f-11ea-9a87-548e43061933.png)  
+![(8)](https://user-images.githubusercontent.com/44233657/83728663-a5bf6f80-a681-11ea-9172-6c5d5f634a92.png)  
 삭제 버튼을 누르면 목록에서 해당 행이 삭제됩니다.  
   
   
-![(9)](https://user-images.githubusercontent.com/44233657/83726891-2c268200-a67f-11ea-9854-0072abcc16ee.png)  
+![(9)](https://user-images.githubusercontent.com/44233657/83728678-a8ba6000-a681-11ea-84cb-46fd4fe45eef.png)  
 행이 삭제되고 누적 지출액도 삭제된 금액만큼 감액됩니다.    
        
       
       
 ## 월별 지출액 보기  
-![(10)](https://user-images.githubusercontent.com/44233657/83726896-2e88dc00-a67f-11ea-8bcb-9163a6869d6f.png)  
+![(10)](https://user-images.githubusercontent.com/44233657/83728695-ab1cba00-a681-11ea-8bc2-8cfe0c93b74d.png)  
 오른쪽 dropdown 메뉴에서 검색하고자 하는 년/월을 선택합니다. 선택한 년/월이 왼쪽 '누적 지출액' 앞에 나타나고 누적 지출액은 0 원이 됩니다.  
   
   
-![(11)](https://user-images.githubusercontent.com/44233657/83726903-2fba0900-a67f-11ea-8660-d98fe62b8ccc.png)  
+![(11)](https://user-images.githubusercontent.com/44233657/83728714-ad7f1400-a681-11ea-9dc4-260561d1d74b.png)  
 검색 버튼을 누르면 해당 월의 지출 목록과 누적 지출액이 계산되어 왼쪽 상단에 나타납니다. 수정과 삭제가 앞에서와 동일하게 가능합니다.  
      
      
