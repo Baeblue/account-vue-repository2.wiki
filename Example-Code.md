@@ -1,8 +1,8 @@
 # Methods involved in Account  
 
 1. The method used to get the household list - Server  
-
-    @PostMapping("/monthly")
+  
+        @PostMapping("/monthly")
     public List<Account> findByDate(@RequestBody SelectedDate selectedDate) {
         System.out.println("Get a List...");
 
@@ -22,6 +22,7 @@
 
         return selectedList;
         }  
+
 
 2. Using Ajax - Client  
   
