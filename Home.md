@@ -6,7 +6,7 @@
   
 2. 아래 화면 -> 입력, 리스트, 그래프 등 확인 가능  
 
-![그림2](https://user-images.githubusercontent.com/44233657/83724609-8887a280-a67b-11ea-8a30-52abdc7251d6.png)  
+![그림3](https://user-images.githubusercontent.com/44233657/83724835-e5835880-a67b-11ea-87e6-5dfe8c82325f.png)  
   
   
   
