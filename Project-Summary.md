@@ -6,7 +6,7 @@
 
 ![이유 캡처](https://user-images.githubusercontent.com/44233657/83724365-1f079400-a67b-11ea-98f1-519799887048.PNG)  
 
-![기술 캡처](https://user-images.githubusercontent.com/44233657/83724389-29c22900-a67b-11ea-9dcf-01676ecd41f2.PNG)  
+![기술 캡처](https://user-images.githubusercontent.com/44233657/84614202-5e967180-af00-11ea-9ea5-63c70c73f40e.PNG)  
 
 ![소개 캡처](https://user-images.githubusercontent.com/44233657/83724393-2b8bec80-a67b-11ea-912b-131edb226994.PNG)  
 
