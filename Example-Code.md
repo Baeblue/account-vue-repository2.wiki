@@ -2,7 +2,7 @@
 
 1. The method used to get the household list - Server  
   
-    public Integer calDailyWage(Integer hourlyWage, String startTime, String endTime) {
+        public Integer calDailyWage(Integer hourlyWage, String startTime, String endTime) {
         dailyWage = 0;
 
         if(hourlyWage == null) {
@@ -43,7 +43,7 @@
 
         dailyWage = timeMap.values().stream().reduce(0, Integer::sum);
         return dailyWage;
-    }
+        }
 
 
 2. Using Ajax - Client  
