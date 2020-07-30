@@ -10,8 +10,6 @@
 
 ![소개 캡처](https://user-images.githubusercontent.com/44233657/83724393-2b8bec80-a67b-11ea-912b-131edb226994.PNG)  
 
-![그림1](https://user-images.githubusercontent.com/44233657/83724399-2f1f7380-a67b-11ea-825d-d0c79e66f28b.png) 
-
 ![6](https://user-images.githubusercontent.com/44233657/88889585-51003580-d27b-11ea-89fc-f938d8601f8d.PNG)  
 
 ![7](https://user-images.githubusercontent.com/44233657/88889588-5198cc00-d27b-11ea-960d-bdf632ea3c4e.PNG)  
